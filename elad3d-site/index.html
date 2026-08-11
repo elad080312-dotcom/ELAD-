@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elad 3D — קליקרים מודפסים בתלת ממד</title>
+<meta name="description" content="קליקרים חמודים מודפסים בתלת ממד. עיצוב מקורי, מחירים מ-9 ש״ח, הזמנה מהירה בוואטסאפ.">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elad-3d.netlify.app/">
+<meta property="og:title" content="Elad 3D — קליקרים מודפסים בתלת ממד">
+<meta property="og:description" content="קליקרים חמודים מודפסים בתלת ממד. עיצוב מקורי, מחירים מ-6 ש״ח, הזמנה מהירה בוואטסאפ.">
+<meta property="og:image" content="https://elad-3d.netlify.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="he_IL">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Elad 3D — קליקרים מודפסים בתלת ממד">
+<meta name="twitter:description" content="קליקרים חמודים מודפסים בתלת ממד. עיצוב מקורי, מחירים מ-6 ש״ח, הזמנה מהירה בוואטסאפ.">
+<meta name="twitter:image" content="https://elad-3d.netlify.app/assets/images/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&family=Secular+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQJWV7KCES"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-ZQJWV7KCES');
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#products">דלגו לתוכן המוצרים</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="assets/images/logo.jpg" alt="Elad 3D — Elad Almagor 3D Printing">
+      <span class="brand-text">
+        <span class="brand-name">ELAD 3D</span>
+        <span class="brand-tagline">קליקרים מודפסים בתלת ממד</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="ניווט ראשי">
+      <a href="#products">המוצרים</a>
+      <a href="#about">אודות</a>
+      <a href="#contact">יצירת קשר</a>
+      <button class="nav-search-btn" id="navSearchBtn" type="button" aria-label="חיפוש מוצר">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </nav>
+
+    <button class="cart-toggle" id="cartToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="cartDrawer">
+      <svg class="cart-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="9" cy="21" r="1"></circle>
+        <circle cx="19" cy="21" r="1"></circle>
+        <path d="M2.5 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21 8H6"></path>
+      </svg>
+      <span class="cart-label">עגלה</span>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">מודפס ביד, קליק אחד בכל פעם</p>
+        <h1 class="hero-title">לחיצה אחת.<br>חיוך מובטח.</h1>
+        <p class="hero-sub">קליקרים קטנים ומודפסים בתלת ממד, בעיצוב מקורי ובצבעים חיים. כל קליקר עובר הדפסה, גימור וניקוי ביד — ומגיע ישר אליכם.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">לצפייה במוצרים</a>
+          <a href="https://wa.me/972549804707" target="_blank" rel="noopener" class="btn btn-ghost">שאלה? כתבו לנו בוואטסאפ</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <img class="hero-photo photo-1" src="assets/images/products/lilo.jpg" alt="">
+        <img class="hero-photo photo-2" src="assets/images/products/kristoff.jpg" alt="">
+        <img class="hero-photo photo-3" src="assets/images/products/bandage.jpg" alt="">
+        <img class="hero-photo photo-4" src="assets/images/products/anna.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-inner">
+      <h2 class="section-title">הקליקרים שלנו</h2>
+      <p class="section-sub">כל הדגמים במלאי. מוסיפים לעגלה ומשלימים הזמנה מהירה בוואטסאפ.</p>
+
+      <div class="product-search">
+        <input type="search" id="productSearch" placeholder="חיפוש קליקר לפי שם..." aria-label="חיפוש מוצר">
+      </div>
+
+      <p class="search-empty" id="searchEmpty" hidden>לא נמצאו קליקרים תואמים — אפשר לבקש אותו בכרטיס האחרון למטה.</p>
+
+      <div class="product-grid">
+
+        <article class="product-card" data-id="lilo" data-name="קליקר לילו" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/lilo.jpg" alt="קליקר לילו — עיצוב גולגולת שחורה עם פרח כתום, מסגרת כתומה">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר לילו</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="anna" data-name="קליקר אנה" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/anna.jpg" alt="קליקר אנה — עיצוב מתולתל בגוני חום וקרם">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר אנה</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="kristoff" data-name="קליקר קריסטוף" data-price="10">
+          <div class="product-media">
+            <img src="assets/images/products/kristoff.jpg" alt="קליקר קריסטוף — כובע כחול עמוק ותלתול זהוב, מסגרת כחולה">
+            <span class="price-sticker">10<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר קריסטוף</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="bandage" data-name="קליקר פלסטר" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/bandage.jpg" alt="קליקר פלסטר — קופסת Boo-Boo Bandages עם פלסטר חייכן שמציץ החוצה">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר פלסטר</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="alien" data-name="קליקר חייזר" data-price="14">
+          <div class="product-media">
+            <img src="assets/images/products/alien.jpg" alt="קליקר חייזר ירוק עומד על צלחת מעופפת אפורה עם נקודות צהובות">
+            <span class="price-sticker">14<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר חייזר</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="stanley" data-name="קליקר כוס סטנלי" data-price="11">
+          <div class="product-media">
+            <img src="assets/images/products/stanley.jpg" alt="קליקר כוס סטנלי ורודה חייכנית עם קשית וידית">
+            <span class="price-sticker">11<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר כוס סטנלי</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="dumpling" data-name="קליקר דאמפלינג" data-price="12">
+          <div class="product-media">
+            <img src="assets/images/products/dumpling.jpg" alt="קליקר דאמפלינג ורוד חייכן על מחזיק מפתחות">
+            <span class="price-sticker">12<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר דאמפלינג</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="pig" data-name="קליקר חזיר" data-price="10">
+          <div class="product-media">
+            <img src="assets/images/products/pig.jpg" alt="קליקר חזיר ורוד עם מסגרת ורודה">
+            <span class="price-sticker">10<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר חזיר</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="dice" data-name="קליקר 2 קוביות" data-price="4">
+          <div class="product-media">
+            <img src="assets/images/products/dice.jpg" alt="קליקר 2 קוביות ירוק עם מחזיק מפתחות">
+            <span class="price-sticker">4<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר 2 קוביות</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="num67" data-name="קליקר 67" data-price="5">
+          <div class="product-media">
+            <img src="assets/images/products/num67.jpg" alt="קליקר 67 כתום עם מחזיק מפתחות">
+            <span class="price-sticker">5<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר 67</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="toilet" data-name="קליקר אסלה עם קקי" data-price="11">
+          <div class="product-media">
+            <img src="assets/images/products/toilet.jpg" alt="קליקר אסלה לבנה עם קקי חום">
+            <span class="price-sticker">11<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר אסלה עם קקי</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="paw" data-name="קליקר כף רגל של כלב" data-price="8">
+          <div class="product-media">
+            <img src="assets/images/products/paw.jpg" alt="קליקר כף רגל של כלב, לבן ושחור">
+            <span class="price-sticker">8<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר כף רגל</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="marker" data-name="קליקר מרקר" data-price="7">
+          <div class="product-media">
+            <img src="assets/images/products/marker.jpg" alt="קליקר מרקר בצבע תכלת">
+            <span class="price-sticker">7<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר מרקר</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="eggs2" data-name="קליקר 2 ביצים" data-price="13">
+          <div class="product-media">
+            <img src="assets/images/products/eggs2.jpg" alt="קליקר 2 ביצים לבנות עם מחזיק מפתחות">
+            <span class="price-sticker">13<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר 2 ביצים</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="deer" data-name="קליקר אייל" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/deer.jpg" alt="קליקר אייל חום ולבן">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר אייל</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="friedegg" data-name="קליקר ביצת עין" data-price="6">
+          <div class="product-media">
+            <img src="assets/images/products/friedegg.jpg" alt="קליקר ביצת עין לבנה עם חלמון צהוב">
+            <span class="price-sticker">6<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר ביצת עין</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="icecream" data-name="קליקר גלידה" data-price="7">
+          <div class="product-media">
+            <img src="assets/images/products/icecream.jpg" alt="קליקר גלידת רך בגביע">
+            <span class="price-sticker">7<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר גלידה</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="hellokitty-deer" data-name="קליקר הלו קיטי אייל" data-price="11">
+          <div class="product-media">
+            <img src="assets/images/products/hellokitty-deer.jpg" alt="קליקר הלו קיטי בתחפושת אייל">
+            <span class="price-sticker">11<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">הלו קיטי אייל</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="hellokitty-winter" data-name="קליקר הלו קיטי בחורף" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/hellokitty-winter.jpg" alt="קליקר הלו קיטי בגרסת חורף ורודה">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">הלו קיטי בחורף</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="hellokitty" data-name="קליקר הלו קיטי" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/hellokitty.jpg" alt="קליקר הלו קיטי ורודה">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר הלו קיטי</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="butter-yellow" data-name="קליקר חמאה צהובה" data-price="11">
+          <div class="product-media">
+            <img src="assets/images/products/butter-yellow.jpg" alt="קליקר חמאה צהובה עם מחזיק מפתחות">
+            <span class="price-sticker">11<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר חמאה צהובה</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="butter-pink" data-name="קליקר חמאה ורודה" data-price="11">
+          <div class="product-media">
+            <img src="assets/images/products/butter-pink.jpg" alt="קליקר חמאה ורודה עם מחזיק מפתחות">
+            <span class="price-sticker">11<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר חמאה ורודה</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="heart" data-name="קליקר לב" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/heart.jpg" alt="קליקר לב כתום-אדום">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר לב</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="lego" data-name="קליקר לגו" data-price="8">
+          <div class="product-media">
+            <img src="assets/images/products/lego.jpg" alt="קליקר קוביית לגו כתומה עם מחזיק מפתחות">
+            <span class="price-sticker">8<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר לגו</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="soccer" data-name="קליקר מחזיק מפתחות כדורגל" data-price="15">
+          <div class="product-media">
+            <img src="assets/images/products/soccer.jpg" alt="קליקר מחזיק מפתחות בצורת כדורגל">
+            <span class="price-sticker">15<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">מחזיק מפתחות כדורגל</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="minnie" data-name="קליקר מיני מאוס" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/minnie.jpg" alt="קליקר מיני מאוס כתום עם פפיון">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר מיני מאוס</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="mickey" data-name="קליקר מיקי מאוס" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/mickey.jpg" alt="קליקר מיקי מאוס כתום">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר מיקי מאוס</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="stitch" data-name="קליקר סטיץ'" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/stitch.jpg" alt="קליקר סטיץ' כחול">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר סטיץ'</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cinderella" data-name="קליקר סינדרלה מאוס" data-price="8">
+          <div class="product-media">
+            <img src="assets/images/products/cinderella.jpg" alt="קליקר סינדרלה מאוס בגוני תכלת">
+            <span class="price-sticker">8<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר סינדרלה מאוס</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cloud" data-name="קליקר ענן" data-price="8">
+          <div class="product-media">
+            <img src="assets/images/products/cloud.jpg" alt="קליקר ענן לבן">
+            <span class="price-sticker">8<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר ענן</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="bowtie" data-name="קליקר פפיון" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/bowtie.jpg" alt="קליקר פפיון ורוד עם מחזיק מפתחות">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר פפיון</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="piranhaplant" data-name="קליקר צמח טורף ממריו" data-price="15">
+          <div class="product-media">
+            <img src="assets/images/products/piranhaplant.jpg" alt="קליקר צמח טורף אדום וירוק ממריו">
+            <span class="price-sticker">15<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">צמח טורף ממריו</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="poop" data-name="קליקר קקי" data-price="9">
+          <div class="product-media">
+            <img src="assets/images/products/poop.jpg" alt="קליקר קקי חום מחייך">
+            <span class="price-sticker">9<span class="price-currency">₪</span></span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר קקי</h3>
+            <button class="btn btn-add" type="button">
+              <span class="btn-add-label">הוספה לעגלה</span>
+              <span class="btn-add-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card custom-request-card">
+          <div class="product-media custom-request-media">
+            <span class="custom-request-icon" aria-hidden="true">?</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">קליקר שלא מצאתם באתר?</h3>
+            <p class="custom-request-sub">ספרו לנו מה בא לכם, ונחזור אליכם.</p>
+            <button class="btn btn-add" type="button" id="customRequestOpenBtn">
+              <span class="btn-add-label">בקשת קליקר בהתאמה אישית</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-inner about-inner">
+      <div class="about-item">
+        <span class="about-icon" aria-hidden="true">🖨️</span>
+        <h3>הדפסה ידנית</h3>
+        <p>כל קליקר מודפס, מנוקה וקורא לבדיקת איכות אחת־אחת — בלי קווי ייצור המוניים.</p>
+      </div>
+      <div class="about-item">
+        <span class="about-icon" aria-hidden="true">💬</span>
+        <h3>הזמנה בוואטסאפ</h3>
+        <p>מוסיפים לעגלה, לוחצים "לשליחת ההזמנה" — וההודעה עם הפירוט כבר מוכנה לשליחה.</p>
+      </div>
+      <div class="about-item">
+        <span class="about-icon" aria-hidden="true">📦</span>
+        <h3>תשלום וסליקה</h3>
+        <p>סליקה מאובטחת באתר בדרך. בינתיים סוגרים הזמנה ותשלום ישירות מולנו בוואטסאפ.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo" src="assets/images/logo.jpg" alt="Elad 3D">
+      <p class="footer-name">ELAD 3D — הדפסות תלת ממד</p>
+    </div>
+    <a class="btn btn-primary" href="https://wa.me/972549804707" target="_blank" rel="noopener">דברו איתנו בוואטסאפ</a>
+    <p class="footer-copy">© <span id="year"></span> Elad 3D. כל הזכויות שמורות.</p>
+  </div>
+</footer>
+
+<form name="order-details" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="netlifyOrderForm" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;">
+  <input type="hidden" name="form-name" value="order-details">
+  <input type="text" name="bot-field" tabindex="-1" autocomplete="off">
+  <input type="text" name="name">
+  <input type="text" name="phone">
+  <input type="text" name="fulfillment">
+  <input type="text" name="payment_method">
+  <input type="text" name="address">
+  <input type="text" name="city">
+  <input type="text" name="zip">
+  <input type="text" name="notes">
+  <textarea name="items"></textarea>
+  <input type="text" name="coupon">
+  <input type="text" name="total">
+  <input type="text" name="source">
+</form>
+
+<form name="custom-request" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="netlifyCustomRequestForm" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;">
+  <input type="hidden" name="form-name" value="custom-request">
+  <input type="text" name="bot-field" tabindex="-1" autocomplete="off">
+  <input type="text" name="name">
+  <input type="text" name="phone">
+  <textarea name="description"></textarea>
+</form>
+
+<div class="product-modal-overlay" id="productModalOverlay" hidden></div>
+<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalName" hidden>
+  <button class="product-modal-close" id="productModalClose" aria-label="סגירה">✕</button>
+  <img class="product-modal-image" id="productModalImage" src="" alt="">
+  <div class="product-modal-body">
+    <h3 class="product-modal-name" id="productModalName"></h3>
+    <p class="product-modal-price" id="productModalPrice"></p>
+    <div class="product-modal-cart-control" id="productModalCartControl"></div>
+  </div>
+</div>
+
+<div class="product-modal-overlay" id="customRequestOverlay" hidden></div>
+<div class="product-modal custom-request-modal" id="customRequestModal" role="dialog" aria-modal="true" aria-labelledby="customRequestTitle" hidden>
+  <button class="product-modal-close" id="customRequestClose" aria-label="סגירה">✕</button>
+  <div class="product-modal-body">
+    <div id="customRequestFormWrap">
+      <h3 class="product-modal-name" id="customRequestTitle">קליקר שלא קיים אצלנו?</h3>
+      <p class="custom-request-modal-sub">ספרו לנו מה בא לכם, נשאיר פרטים ונחזור אליכם.</p>
+
+      <div class="custom-request-fields">
+        <div class="field-row">
+          <label class="field">
+            <span>שם פרטי</span>
+            <input type="text" id="crName" autocomplete="given-name">
+          </label>
+          <label class="field">
+            <span>שם משפחה</span>
+            <input type="text" id="crLastName" autocomplete="family-name">
+          </label>
+        </div>
+        <label class="field">
+          <span>טלפון</span>
+          <input type="tel" id="crPhone" autocomplete="tel" inputmode="tel">
+        </label>
+        <label class="field">
+          <span>איזה קליקר תרצו?</span>
+          <textarea id="crDesc" rows="3"></textarea>
+        </label>
+        <p class="field-error" id="crFieldError" hidden>נא למלא שם, שם משפחה, טלפון ותיאור קצר.</p>
+      </div>
+
+      <button class="btn btn-primary custom-request-submit" type="button" id="crSubmitBtn">שליחה</button>
+    </div>
+
+    <div class="custom-request-success" id="customRequestSuccess" hidden>
+      <span class="custom-request-success-icon" aria-hidden="true">✓</span>
+      <p class="custom-request-success-title">הבקשה נשלחה!</p>
+      <p class="custom-request-success-sub">קיבלנו את הפרטים ונחזור אליכם בהקדם.</p>
+    </div>
+  </div>
+</div>
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+  <div class="cart-drawer-head">
+    <h2 id="cartTitle">העגלה שלכם</h2>
+    <button class="cart-close" id="cartClose" aria-label="סגירת העגלה">✕</button>
+  </div>
+
+  <div class="cart-scroll">
+  <div class="cart-items" id="cartItems"></div>
+
+  <p class="cart-empty" id="cartEmpty">
+    העגלה ריקה — בחרו קליקר מהקולקציה ולחצו "הוספה לעגלה".
+  </p>
+
+  <div class="cart-footer">
+    <fieldset class="fulfillment">
+      <legend class="fulfillment-label">איך תרצו לקבל את ההזמנה?</legend>
+
+      <label class="fulfillment-option">
+        <input type="radio" name="fulfillment" value="pickup" checked>
+        <span class="fulfillment-text">
+          <strong>איסוף עצמי מבאר יעקב</strong>
+          <small>בתיאום מראש · ללא עלות</small>
+        </span>
+      </label>
+
+      <label class="fulfillment-option">
+        <input type="radio" name="fulfillment" value="delivery">
+        <span class="fulfillment-text">
+          <strong>משלוח עד הבית</strong>
+          <small>תוספת 35 ₪</small>
+        </span>
+      </label>
+    </fieldset>
+
+    <fieldset class="fulfillment" id="paymentMethodSection" hidden>
+      <legend class="fulfillment-label">איך תרצו לשלם?</legend>
+
+      <label class="fulfillment-option">
+        <input type="radio" name="paymentMethod" value="cash" checked>
+        <span class="fulfillment-text">
+          <strong>מזומן בעת האיסוף</strong>
+          <small>משלמים במקום, בלי תשלום מראש</small>
+        </span>
+      </label>
+
+      <label class="fulfillment-option">
+        <input type="radio" name="paymentMethod" value="bit">
+        <span class="fulfillment-text">
+          <strong>ביט</strong>
+        </span>
+      </label>
+    </fieldset>
+
+    <div class="order-recap" id="orderRecap"></div>
+
+    <div class="contact-fields" id="contactFields">
+      <p class="contact-fields-title">פרטים למילוי</p>
+      <div class="field-row">
+        <label class="field">
+          <span>שם פרטי</span>
+          <input type="text" id="fName" autocomplete="given-name">
+        </label>
+        <label class="field">
+          <span>שם משפחה</span>
+          <input type="text" id="fLastName" autocomplete="family-name">
+        </label>
+      </div>
+
+      <label class="field">
+        <span>טלפון ליצירת קשר</span>
+        <input type="tel" id="fPhone" autocomplete="tel" inputmode="tel">
+      </label>
+
+      <div class="address-fields" id="addressFields" hidden>
+        <label class="field">
+          <span>כתובת (רחוב ומספר)</span>
+          <input type="text" id="fAddress" autocomplete="street-address">
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span>עיר</span>
+            <input type="text" id="fCity" autocomplete="address-level2">
+          </label>
+          <label class="field">
+            <span>מיקוד</span>
+            <input type="text" id="fZip" autocomplete="postal-code" inputmode="numeric">
+          </label>
+        </div>
+
+        <label class="field">
+          <span>הערות למשלוח (אופציונלי)</span>
+          <input type="text" id="fNotes">
+        </label>
+      </div>
+
+      <p class="field-error" id="fieldError" hidden>נא למלא את כל השדות המסומנים לפני שליחת ההזמנה.</p>
+    </div>
+
+    <div class="coupon-box">
+      <span class="coupon-label">קוד קופון</span>
+      <div class="coupon-input-row">
+        <input type="text" id="couponInput" placeholder="הזינו קוד" autocapitalize="characters">
+        <button class="coupon-apply-btn" id="couponApplyBtn" type="button">החלה</button>
+      </div>
+      <p class="coupon-message" id="couponMessage" hidden></p>
+    </div>
+
+    <div class="cart-shipping-line" id="shippingLine" hidden>
+      <span>משלוח</span>
+      <strong>35 ₪</strong>
+    </div>
+
+    <div class="cart-shipping-line cart-discount-line" id="discountLine" hidden>
+      <span>הנחה (<span id="discountCode"></span>)</span>
+      <strong id="discountAmount">-0 ₪</strong>
+    </div>
+
+    <div class="cart-subtotal">
+      <span>סה״כ לתשלום</span>
+      <strong id="cartTotal">0 ₪</strong>
+    </div>
+    <a class="btn btn-primary btn-checkout" id="checkoutBtn" href="#" target="_blank" rel="noopener">
+      לשליחת ההזמנה בוואטסאפ
+    </a>
+
+    <div id="bitPaySection">
+      <div class="pay-divider"><span>או</span></div>
+
+      <div class="bit-pay">
+        <p class="bit-pay-label">תשלום ישיר בביט</p>
+        <p class="bit-pay-instructions">
+          שלחו <strong id="bitAmount">0 ₪</strong> בביט למספר:
+        </p>
+        <div class="bit-pay-number">
+          <span id="bitPhone">054-980-4707</span>
+          <button class="bit-copy" id="bitCopy" type="button">העתקת מספר</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cash-note" id="cashNote" hidden>
+      <span class="cash-note-icon" aria-hidden="true">💵</span>
+      <p>משלמים במזומן ישירות בעת האיסוף מבאר יעקב — אין צורך בתשלום מראש.</p>
+    </div>
+
+    <p class="cart-note">שלמתם? שלחו לנו אישור/צילום מסך בוואטסאפ ונאשר את ההזמנה.</p>
+  </div>
+  </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>
